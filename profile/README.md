@@ -1,4 +1,4 @@
-<a href="https://sofrarium.github.io/"><img src="https://sofrarium.github.io/share-en.jpg" width="100%" alt="Every visit leaves a plate: seven painted plates on a round tablecloth"></a>
+<a href="https://sofrarium.github.io/"><img src="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/share-en.jpg" width="100%" alt="Every visit leaves a plate: seven painted plates on a round tablecloth"></a>
 
 # Sofrarium
 
@@ -7,10 +7,10 @@ A private restaurant journal for iPhone. Write down where you ate, and the eveni
 Two visits never look quite alike. Your rating picks the glaze, the city shapes the rim, and the kitchen decides what is painted in the middle. The more you remember, the finer the plate gets: bare clay, glazed, painted, and with a photo the edge turns to gold.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://sofrarium.github.io/screens/visit-en-dark.webp"><img src="https://sofrarium.github.io/screens/visit-en.webp" width="24%" alt="A visit with its plate, the dishes and the note"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://sofrarium.github.io/screens/map-en-dark.webp"><img src="https://sofrarium.github.io/screens/map-en.webp" width="24%" alt="Restaurants on a map"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://sofrarium.github.io/screens/studio-en-dark.webp"><img src="https://sofrarium.github.io/screens/studio-en.webp" width="24%" alt="The workshop, where a plate is designed by hand"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://sofrarium.github.io/screens/trip-en-dark.webp"><img src="https://sofrarium.github.io/screens/trip-en.webp" width="24%" alt="A trip as one long tablecloth full of plates"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/visit-en-dark.webp"><img src="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/visit-en.webp" width="24%" alt="A visit with its plate, the dishes and the note"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/map-en-dark.webp"><img src="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/map-en.webp" width="24%" alt="Restaurants on a map"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/studio-en-dark.webp"><img src="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/studio-en.webp" width="24%" alt="The workshop, where a plate is designed by hand"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/trip-en-dark.webp"><img src="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/trip-en.webp" width="24%" alt="A trip as one long tablecloth full of plates"></picture>
 </p>
 
 **What it is good at**
@@ -26,7 +26,7 @@ Two visits never look quite alike. Your rating picks the glaze, the city shapes 
 
 ---
 
-<a href="https://sofrarium.github.io/tr/"><img src="https://sofrarium.github.io/share-tr.jpg" width="100%" alt="Her ziyaret bir tabak bırakır"></a>
+<a href="https://sofrarium.github.io/tr/"><img src="https://raw.githubusercontent.com/sofrarium/.github/main/profile/pictures/share-tr.jpg" width="100%" alt="Her ziyaret bir tabak bırakır"></a>
 
 **Türkçe.** Sofrarium sana özel bir restoran günlüğü. Nerede yediğini yaz, akşam saklayacağın bir seramik tabağa dönüşsün. Sırrın rengini puanın, kenarını şehir, ortasındaki deseni mutfak belirler. Hesap yok, reklam yok, takip yok.
 
